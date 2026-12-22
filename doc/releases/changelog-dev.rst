@@ -3033,6 +3033,10 @@ Documentation 📝
 Bug fixes 🐛
 ~~~~~~~~~~~~
   
+* Fixed :meth:`.FermiWord.to_mat` and :meth:`.FermiSentence.to_mat` raising an error for operators
+  that do not act on any orbital, such as the fermionic identity.
+  `(#XXXX) <https://github.com/PennyLaneAI/pennylane/pull/XXXX>`__
+
 * Fixed ``qp.pow`` returning incomplete eigenvalues or raising a broadcasting error for batched exponents.
   `(#10814) <https://github.com/PennyLaneAI/pennylane/pull/10814>`__
 
